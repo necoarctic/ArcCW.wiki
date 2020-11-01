@@ -1,3 +1,3 @@
 Attachments.
 
-`lua/arccw/shared/attachments/`
+Place them in `lua/arccw/shared/attachments/`
