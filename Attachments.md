@@ -1,3 +1,3 @@
 Attachments.
 
-Place them in `lua/arccw/shared/attachments/`
+Place them in `YOUR_ADDON/lua/arccw/shared/attachments/`
