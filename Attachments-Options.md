@@ -1,4 +1,3 @@
-`
 att.PrintName = ""
 att.Icon = nil
 att.Description = ""
@@ -452,4 +451,3 @@ att.Mult_CycleTime = 1
 
 att.AttachSound = nil
 att.DetachSound = nil
-`
