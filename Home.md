@@ -9,5 +9,5 @@ Place them in `YOUR_ADDON/lua/arccw/shared/attachments/`
 
 ## Use
 ### Controls
-* Press your **CONTEXT MENU** key to open the customization screen.
-* Press your **SUIT ZOOM** key to select a firemode.
+* Press your **CONTEXT MENU** key (C by default) to open the customization screen.
+* Press your **SUIT ZOOM** key (X by default) to select a firemode.
