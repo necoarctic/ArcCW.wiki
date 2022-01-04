@@ -1,8 +1,8 @@
 # Commands
-## Shared
 ## Serverside
 ## Clientside
 # Variables
-## Shared
 ## Serverside
+### General
+### TTT
 ## Clientside
