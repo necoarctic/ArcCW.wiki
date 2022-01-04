@@ -14,9 +14,12 @@ Learn how to use and/or develop using ArcCW
 ### Attachments
 Place them in `YOUR_ADDON/lua/arccw/shared/attachments/`  
 Read [Attachment Parameters](https://github.com/HaodongMo/ArcCW/wiki/Attachment-Parameters) for options you can use in your own attachments
+### Weapons
+Nothing here yet!
 
 ## Hosting
 ### TTT
+TODO: Describe these convars.
 * arccw_enable_customization
 * arccw_ttt_atts
 * arccw_ttt_replace
