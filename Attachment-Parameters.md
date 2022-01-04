@@ -1,6 +1,7 @@
 
 These can be found in `lua/arccw/shared/attachments/default.lua`  
-Many of these can be used in the weapon script itself
+Many of these can be used in the weapon script itself  
+99.99% of all ArcCW hooks have `wep` as their first parameter.
 
 ***
 
@@ -120,3 +121,54 @@ Flags to require for this attachment to be installed.
 ### ExcludeFlags
 `table`  
 Flags that will not allow this attachment to be installed.
+### Hook_ExtraFlags
+**ArcCW hook**  
+`function`  
+Parameters are `wep, data`  
+`data` is a `table`  
+I'm not sure.  
+Any strings present in data will be added to the weapon's flags.
+### SubSlots
+`table`
+A very powerful system to allow additional slots to be added to the weapon.  
+**UNFINISHED. DO NOT USE.**
+### Max
+`number`  
+Defines how many of these attachments are allowed to be installed on this weapon.
+### Model
+`string`  
+Model to use to represent this attachment.
+### HideModel
+`boolean`  
+Don't draw the model.
+### ModelBodygroups
+`string`  
+String of bodygroups that should be toggled on the model.
+EX:  
+```
+att.ModelBodygroups = "01120000"
+```
+### ModelSkin
+`number`  
+The skin that should be used on this model.
+### ModelScale
+`Vector`  
+Scale applied to the model.
+### ModelOffset
+`Vector`  
+Offset applied to the model.
+### OffsetAng
+`Angle`  
+Angle offset applied to the model.
+### ModelIsShield
+`boolean`
+Whether the model should have a collision model.
+### ShieldResistance
+`number`  
+How much penetration an ArcCW weapon should have to shoot through this shield.
+### ShieldBone
+`string`  
+Which bone the shield model should be attached to.
+### DrawFunc
+`function`  
+Parameters are `wep, element, vm`
