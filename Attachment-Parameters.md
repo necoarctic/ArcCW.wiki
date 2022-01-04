@@ -93,3 +93,30 @@ Adds a prefix to the weapon name.
 ### AddSuffix
 `string`  
 Adds a suffix to the weapon name.
+### ToggleStats
+`table`  
+A very powerful system to allow changing of stats by the player.  
+EX: 
+```
+NO EXAMPLE YET!
+NO EXAMPLE YET!
+NO EXAMPLE YET!
+NO EXAMPLE YET!
+NO EXAMPLE YET!
+NO EXAMPLE YET!
+```
+### KeepBaseIrons
+`boolean`  
+Whether this optic should keep the original ironsight position intact.
+### BaseIronsFirst
+`boolean`  
+Whether the original ironsights should the first one used.
+### GivesFlags
+`table`  
+Flags to give when this attachment is installed.
+### RequireFlags
+`table`  
+Flags to require for this attachment to be installed.
+### ExcludeFlags
+`table`  
+Flags that will not allow this attachment to be installed.
