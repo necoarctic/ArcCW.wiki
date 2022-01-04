@@ -8,5 +8,6 @@ Learn how to use and/or develop using ArcCW
 Place them in `YOUR_ADDON/lua/arccw/shared/attachments/`
 
 ## Use
-
-## Blah
+### Controls
+* Press your **CONTEXT MENU** key to open the customization screen.
+* Press your **SUIT ZOOM** key to select a firemode.
