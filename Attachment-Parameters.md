@@ -213,6 +213,6 @@ Damage to apply every second to the attachment.
 
 ### DrawFunc
 `function`  
-Parameters are `wep, element, wm`
+Parameters are `wep, element, wm`  
 `element` is a `??? Entity maybe ???`  
 `wm` is a `??? Entity maybe ???`  
