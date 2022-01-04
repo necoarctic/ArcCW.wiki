@@ -1,6 +1,6 @@
 
 These can be found in `lua/arccw/shared/attachments/default.lua`  
-Many of these can be used in the weapon script itself  
+Many of these can be used in the weapon script itself, especially hooks  
 99.99% of all ArcCW hooks have `wep` as their first parameter.
 
 ***
