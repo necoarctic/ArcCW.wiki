@@ -18,4 +18,4 @@ Read [Attachment Parameters](https://github.com/HaodongMo/ArcCW/wiki/Attachment-
 Nothing here yet!
 
 ## Hosting
-Read [Console SaSASAS](https://github.com/HaodongMo/ArcCW/wiki/sahfsaghwef) for options you can use in your own attachments
+Read [Console Variables and Commands](https://github.com/HaodongMo/ArcCW/wiki/Console-Variables-and-Commands) for options you can use for hosting a server with ArcCW.
