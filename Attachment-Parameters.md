@@ -122,7 +122,6 @@ Flags to require for this attachment to be installed.
 `table`  
 Flags that will not allow this attachment to be installed.
 ### Hook_ExtraFlags
-**ArcCW hook**  
 `function`  
 Parameters are `wep, data`  
 `data` is a `table`  
@@ -161,7 +160,7 @@ Offset applied to the model.
 `Angle`  
 Angle offset applied to the model.
 ### ModelIsShield
-`boolean`
+`boolean`  
 Whether the model should have a collision model.
 ### ShieldResistance
 `number`  
@@ -169,6 +168,51 @@ How much penetration an ArcCW weapon should have to shoot through this shield.
 ### ShieldBone
 `string`  
 Which bone the shield model should be attached to.
+### Charm
+`boolean`  
+Whether this attachment should be a charm.
+### CharmBone
+`string`  
+Not 100% sure.
+### CharmModel
+`string`  
+Model to use for the charm.
+### CharmOffset
+`Vector`  
+Offset applied to the charm.
+### CharmScale
+`Vector`  
+Scale applied to the charm.
+### CharmSkin
+`number`  
+Skin used on the charm model.
+### CharmBodygroups
+`string`  
+Bodygroups used on the charm model.
+### Health
+`number`  
+Health used for breakable attachments.
+### ShieldCorrectPos
+`Vector`  
+Offset applied to the shield collision model.
+### ShieldCorrectAng
+`Angle`  
+Angle to apply to the shield collision model.
+### DamageOnShoot
+`number`  
+Damage to apply to the attachment on weapon fire.
+### DamageOnReload
+`number`  
+Damage to apply to the attachment when the weapon is reloaded.
+### DamagePerSecond
+`number`  
+Damage to apply every second to the attachment.
+
+
+
+
 ### DrawFunc
 `function`  
-Parameters are `wep, element, vm`
+Parameters are `wep, element, wm`
+`element` is a `??? Entity maybe ???`  
+`wm` is a `??? Entity maybe ???`  
