@@ -39,7 +39,7 @@ att.Desc_Cons = {
 List of neutral information used in the Customization UI.  
 EX: 
 ```
-att.Desc_Neutral = {
+att.Desc_Neutrals = {
     "This describes something neutral about the attachment or some controls"
 }
 ```
