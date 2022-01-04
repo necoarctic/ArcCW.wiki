@@ -4,11 +4,11 @@ Learn how to use and/or develop using ArcCW
 
 ## Use
 ### Controls
-* Press your **CONTEXT MENU** key (C by default) to open the customization screen.
-* Press your **SUIT ZOOM** key (X by default) to select a firemode.
-* Double-press your **USE** key (E by default) to switch between backup sights.
-* Press your **USE** and **PRIMARY ATTACK** key simultaneously to bash.
-* Use your **SCROLL WHEEL** to change your zoom level in certain sights.
+* To open the Customization UI, press your **CONTEXT MENU** key. (C by default)
+* To select a firemode, press your **SUIT ZOOM** key. (X by default)
+* To switch between sights, double-press your **USE** key. (E by default)
+* To bash your weapon, press your **USE** and **PRIMARY ATTACK** key simultaneously.
+* To change your sight's zoom level, use your **SCROLL WHEEL**.
 
 ## Development
 ### Attachments
