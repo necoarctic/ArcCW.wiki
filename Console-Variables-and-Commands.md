@@ -1,4 +1,4 @@
-# Commands
+# Console Variables
 ## Serverside
 | ConVar | Default | Description |
 | -- | -- | -- |
@@ -94,7 +94,7 @@
 _  
 ***
 _  
-# Variables
+# Console Commands
 ## Serverside
 ### General
 ### TTT
