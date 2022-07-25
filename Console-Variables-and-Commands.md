@@ -55,7 +55,7 @@
 | arccw_ammo_detonationmode | 2 | The type of ammo detonation to use. -1 = don't explode, 0 = simple explosion, 1 = fragmentation, 2 = full
 | arccw_ammo_autopickup | 1 | Whether to pick up ammo when walking over in addition to pressing Use.
 | arccw_ammo_largetrigger | 1 | Whether to use larger trigger boxes for ammo, similar to HL2. Only useful when autopickup is true.
-CreateConVar("arccw_ammo_rareskin", 0.08, FCVAR_ARCHIVE + FCVAR_REPLICATED, "Chance for a rare skin to appear. Only specific models have these.", 0, 1)
+| arccw_ammo_rareskin| 0.08 | Chance for a rare skin to appear. Only specific models have these.
 | arccw_ammo_chaindet | 1 | Whether to allow ammoboxes to detonate each other. If disabled, they will still be destroyed but !explode.
 | arccw_ammo_replace | 0 | If enabled, all vanilla ammo entities will be forcefully replaced with ArcCW equivalents.
 | arccw_mult_ammohealth | 1 | Multiplier for how much health ammo boxes have. Set to -1 for indestructible boxes.
@@ -69,10 +69,10 @@ CreateConVar("arccw_ammo_rareskin", 0.08, FCVAR_ARCHIVE + FCVAR_REPLICATED, "Cha
 | arccw_clicktocycle | 0 | Whether to make it so left clicking after shooting cycles instead of on mouse release.
 | arccw_throwinertia | 1 | Set to make throwable equipment inherit the player's velocity.
 | arccw_bullet_enable | 0 | Use physical bullets with drop and travel time.
-| arccw_bullet_velocity | 1 | Use physical bullets with drop and travel time.
+| arccw_bullet_velocity | 1 | Multiplier for physical bullet muzzle velocity.
 | arccw_bullet_drag | 1 | Use physical bullets with drop and travel time.
-| arccw_bullet_lifetime | 10 | Use physical bullets with drop and travel time.
-| arccw_bullet_gravity | 600 | Use physical bullets with drop and travel time.
+| arccw_bullet_lifetime | 10 | Maximum physical bullet lifetime.
+| arccw_bullet_gravity | 600 | Default gravity of physical bullets.
 | arccw_weakensounds | 0 | Reduce all weapons' firing volume by this much decibels, making it easier to hide shooting sounds. Clamped to 60-150dB.
 | arccw_desync | 0 | Turning this on prevents cheaters from predicting the bullet direction/spread, making the nospread cheat useless.
 | arccw_aimassist | 0 | Enable A I M B O T
@@ -80,10 +80,10 @@ CreateConVar("arccw_ammo_rareskin", 0.08, FCVAR_ARCHIVE + FCVAR_REPLICATED, "Cha
 | arccw_aimassist_cone | 5 | The angle of the cone within which targets can be seeked.
 | arccw_aimassist_distance | 1024 | The distance within which aim assist will trigger.
 | arccw_aimassist_intensity | 0.5 | How strong the assist is.
-| arccw_malfunction | 1 | 
+| arccw_malfunction | 1 | Enable random malfunctions. Set to 2 to enable on weapons without jam animations as well.
 | arccw_attinv_giveonspawn | 0 | Give this many random attachments to players on spawn.
 | arccw_reloadincust | 0 | Allow players to reload when customizing.
-| arccw_freeaim | 0 | 
+| arccw_freeaim | 0 | Enable free aim (also reduces hip dispersion to compensate). Set to 2 to not compensate for hip dispersion.
 | arccw_reloadatts_mapcleanup | 0 | Whether to reload ArcCW attachments on admin clean up.
 | arccw_reloadatts_registerentities | 1 | Register attachment entities. This may increase time to reload attachments.
 | arccw_reloadatts_showignored | 0 | Whether to include attachments set to Ignore.
