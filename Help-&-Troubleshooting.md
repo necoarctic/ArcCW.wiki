@@ -9,6 +9,15 @@ This page is not complete.
   - Consulting a list of incompatible addons
   - Mocking the reader for having more than 200 addons
 
+# Cheap Scopes
+### "Why are my scopes so blurry?"
+
+- Cheap Scopes may be enabled.
+  - This is a different type of scope rendering that may improve performance when using weapons with scopes.
+- To turn Cheap Scopes off:
+    - Go to **ArcCW**, **Scopes**, and turn off **Cheap Scopes**.
+  - Alternatively, the ConVar is `arccw_cheapscopes 0`
+
 # Underbarrel Weapons
 ### "How do I use my underbarrel weapon?"
 
@@ -22,8 +31,10 @@ This page is not complete.
 
 - Free Attachments may be disabled.
   - This may be due to a server you joined having it disabled.
-- To enable Free Attachments, open your **SPAWNMENU**, and look for the **OPTIONS** tab.
-  - Go to **ArcCW**, **Attachments**, and turn on **Free Attachments**.
+- To enable Free Attachments:
+  - Open your **SPAWNMENU**, and look for the **OPTIONS** tab.
+    - Go to **ArcCW**, **Attachments**, and turn on **Free Attachments**.
+  - Alternatively, the ConVar is `arccw_attinv_free 1`
 
 # cam.End3D errors
 ### "Warning: Calling cam.End3D because someone forgot to!"
