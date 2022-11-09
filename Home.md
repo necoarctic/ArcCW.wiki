@@ -11,7 +11,8 @@ Learn how to use and/or develop using ArcCW
 * To change your sight's zoom level, use your **SCROLL WHEEL**.
 
 ## Development
-For quick reference, use the [cheat sheet](https://github.com/HaodongMo/ArcCW/wiki/Cheat-Sheet)
+For quick reference, use the [cheat sheet](https://github.com/HaodongMo/ArcCW/wiki/Cheat-Sheet).
+
 Also see [this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2136192016).
 
 ### Attachments
