@@ -28,3 +28,15 @@ if SERVER then
   wep:NetworkWeapon() -- Update attachment info for all clients
 end
 ```
+
+### Override weapon stats through an external hook
+For specifics, see [this wiki page.](https://github.com/HaodongMo/ArcCW/wiki/Weapon-Attributes-&-The-Buff-System#variable-hooks)
+
+```
+-- Set Damage to 999 if user is admin
+att.O_Hook_Override_Damage = function(wep, data)
+  if IsValid(wep:GetOwner()) and wep:GetOwner():IsPlayer() and wep:GetOwner():IsAdmin() then
+    return {current = 999}
+  end
+end
+```
