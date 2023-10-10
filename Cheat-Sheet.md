@@ -18,3 +18,13 @@ end
 local wep = LocalPlayer():GetActiveWeapon()
 print(wep.Attachments[1].Installed) -- Attachment in first slot
 ```
+
+### Set attachment on a weapon
+```
+if SERVER then
+  local wep = Entity(1):GetActiveWeapon()
+  wep.Attachments[1].Installed = "optic_reddot"
+  wep.Attachments[2].Installed = "muzz_compensator"
+  wep:NetworkWeapon() -- Update attachment info for all clients
+end
+```
