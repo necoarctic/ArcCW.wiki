@@ -94,8 +94,7 @@ Hooks are processed similar to GMod hooks - they run until the first function re
 
 Importantly, tables are pass-by-reference in Lua, so if the data parameter passed in is a table, modifications you make will affect the original value - this is useful to modify values without interfering with other hooks.
 
-Consider these two hooks (assume they are in separate attachments):
-
+Consider these two hooks (assume they are in separate attachments). If both of these are equipped on one weapon, we can expect 250% damage when hitting a headshot on an NPC.
 ```lua
 -- In attachment foo: 125% damage on a headshot
 att.Hook_BulletHit = function(wep, data)
@@ -106,7 +105,7 @@ att.Hook_BulletHit = function(wep, data)
 end
 
 -- In attachment bar: 200% damage against NPCs
-att.Hook_BulletHit = function(wep, data)
+att.Hook_ModifyRecoil = function(wep, data)
     if SERVER and data.tr and IsValid(data.tr.Entity) and data.tr.Entity:IsNPC() then
         data.damage = data.damage * 2
     end
@@ -114,7 +113,16 @@ att.Hook_BulletHit = function(wep, data)
 end
 ```
 
-If both of these are equipped on one weapon, we can expect 250% damage when hitting a headshot on an NPC.
+You can also use GMod's hook system on these hooks.
+```lua
+-- Admins have no recoil
+-- Note that rec is a table of format {Recoil = 1, RecoilSide = 1, VisualRecoilMul = 1}, and should not be returned
+hook.Add("Hook_ModifyRecoil", function(wep, rec)
+  if wep:GetOwner():IsPlayer() and wep:GetOwner():IsAdmin() then
+    rec.Recoil = 0
+  end
+end)
+```
 
 ## Variable Hooks
 
